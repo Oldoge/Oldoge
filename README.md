@@ -14,7 +14,7 @@ I specialize in building high-performance autonomous systems that bridge the gap
 
 ### Tech Stack & Tools:
 * **Backend:** Python (FastAPI, Asyncio, SQLAlchemy)
-* **AI/LLM:** OpenAI API (GPT-5.4/5.4-mini), Prompt Engineering, RAG, Google Gemini API (3.1 pro / 3 flash / 3 flash lite)
+* **AI/LLM:** OpenAI API (GPT-6 astra/5.6), Prompt Engineering, RAG, Google Gemini API (3.1 pro / 3.8 flash / 3.5 flash lite)
 * **Databases:** PostgreSQL, Redis
 * **DevOps:** Docker & Docker Compose, Linux, Ngrok
 * **Tools:** Pipedrive API, WeasyPrint (PDF Gen), Jinja2
