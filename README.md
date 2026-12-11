@@ -1,120 +1,160 @@
-### AI & Automation Specialist | Python Engineer | Intelligent Systems
+### AI & Automation Engineer | Backend Systems | Autonomous Infrastructure
 
-**Based in Riga, Latvia · European Union**
+`Riga, Latvia · EU`
 
-I work at the intersection of software engineering, artificial intelligence, and business process automation.
+**Building systems that turn intelligence into action.**
 
-My focus is on building reliable systems that transform complex business requirements into scalable, maintainable, and measurable technical solutions — from enterprise automation to autonomous AI infrastructure.
+I design and develop intelligent software systems at the intersection of artificial intelligence, backend engineering, business automation, and infrastructure.
 
----
+My interests extend beyond integrating AI into existing applications — towards building systems capable of executing, coordinating, evaluating, and recovering from complex workflows with minimal human intervention.
 
-## Professional Experience
-
-**Graduate AI & Automation Specialist — RS Group**
-
-Working within an international Centre of Expertise, focusing on:
-
-- Business process analysis and automation
-- AI-powered enterprise solutions
-- Process optimization and digital transformation
-- Python-based automation and system integrations
-- Collaboration with technical and business stakeholders
-- Solution reliability, documentation, and continuous improvement
+Currently working as a **Graduate AI & Automation Specialist at RS Group**, while independently developing experimental autonomous systems and self-hosted infrastructure.
 
 ---
 
-## Selected Projects
+## Engineering Portfolio
 
-### Intelligent CRM Automation
-
-An independently developed commercial automation ecosystem built around Pipedrive.
-
-- Automated sales and financial document workflows
-- Two-stage product matching using fuzzy search and LLM-based selection
-- Dynamic VAT and leasing calculations
-- Asynchronous processing, caching, and message queues
-- Automated PDF generation and external API integrations
-- Error monitoring, retry mechanisms, and failure recovery
-
-**Impact:** Approximately 35% reduction in manual processing time.
+| Project | Domain | Status |
+|---|---|---|
+| Autonomous AI Workforce | Multi-Agent Systems & Orchestration | Active Development |
+| Intelligent CRM Ecosystem | Commercial Automation & Backend | Production |
+| Autonomous Trading Research | Quantitative Research & AI | Experimental |
+| Personal Infrastructure | Self-Hosted Services & Networking | Operational |
 
 ### Autonomous AI Workforce
 
-An experimental multi-agent infrastructure designed to coordinate specialized AI agents across independent workflows.
+A personal engineering initiative exploring the architecture of autonomous digital workforces.
 
-- Agent orchestration and task delegation
-- Persistent memory and knowledge management
-- Human-in-the-loop approval mechanisms
-- Permission management and execution isolation
-- Resource and inference budget management
-- Automated testing, monitoring, and recovery
-- Financial research and simulated algorithmic trading experiments
+The objective is to build an infrastructure where specialized AI agents can independently execute workflows, coordinate tasks, manage resources, and operate within clearly defined security and financial boundaries.
 
-Currently under active development as a long-term personal research and engineering project.
+Core engineering areas:
 
-### Self-Hosted Infrastructure & Homelab
+- Multi-agent orchestration and asynchronous execution
+- Persistent context and knowledge management
+- Granular permissions and execution isolation
+- Token consumption and operational budget controls
+- Automated recovery and interruption handling
+- Independent verification and acceptance testing
+- Human oversight and controlled autonomy
 
-A personal environment for experimenting with infrastructure, networking, and autonomous services.
+**Engineering scale:** 1,400+ automated tests in the current development suite.
 
-- Proxmox virtualization and Linux containers
-- Docker-based application deployment
-- Secure remote access through Tailscale
-- Cloudflare Tunnel and reverse proxy configurations
-- Self-hosted AI services and home automation
-- Infrastructure monitoring and service management
+### Intelligent CRM Ecosystem
+
+An independently engineered commercial system connecting business operations, financial calculations, and artificial intelligence.
+
+- Event-driven architecture built around Pipedrive
+- Hybrid product retrieval using fuzzy search and LLM selection
+- Automated financial calculations and document generation
+- Distributed asynchronous processing
+- Message queues, caching, retries, and dead-letter queues
+- Production monitoring and automated incident notifications
+
+**Business impact:** Approximately 35% reduction in manual processing time.
+
+### Autonomous Trading Research
+
+An experimental research environment investigating the application of AI, quantitative analysis, and autonomous decision-making to financial markets.
+
+Research areas include:
+
+- Market intelligence and event-driven analysis
+- Multi-model evaluation and signal classification
+- Risk-aware decision-making
+- Strategy evaluation and simulated execution
+- Inference cost optimization
+
+Research and paper trading only.
+
+### Personal Infrastructure
+
+A privately operated infrastructure environment supporting software experimentation, AI workloads, networking, and automation.
+
+Built around Proxmox, Linux, containerized services, secure networking, and self-hosted applications.
 
 ---
 
-## Technology Stack
+## Architecture Philosophy
 
-| Domain | Technologies |
-|---|---|
-| Backend Engineering | Python, FastAPI, Asyncio, SQLAlchemy |
-| Artificial Intelligence | OpenAI API, Google Gemini API, LLM integrations, RAG, AI Agents |
-| Data & Messaging | PostgreSQL, Redis, RabbitMQ |
-| Business Automation | REST APIs, Webhooks, Pipedrive, Google Workspace, Power Automate, UiPath |
-| Infrastructure | Docker, Linux, Proxmox, Nginx, Cloudflare, Tailscale |
-| Quality & Reliability | Pytest, Sentry, Ruff, Git, CI/CD |
-| Document Automation | Jinja2, WeasyPrint, DOCX, PDF |
-
----
-
-## Engineering Philosophy
-
-I believe automation should deliver measurable business value rather than simply replace manual actions.
-
-My approach combines:
-
-- Business requirements before technical implementation
-- Reliability and maintainability by design
-- Security, isolation, and controlled autonomy
-- Measurable efficiency and operational improvements
-- Continuous testing and iterative development
+**Autonomy without control is a liability. Automation without measurable value is overhead.**
 
 ```mermaid
-graph LR
-    A[Business Problem] --> B[Process Analysis]
-    B --> C[Solution Architecture]
-    C --> D[AI & Automation]
-    D --> E[Testing & Validation]
-    E --> F[Deployment]
-    F --> G[Monitoring & Analytics]
+graph TD
+    A[Business Objectives] --> B[Orchestration Layer]
+    B --> C[Policy and Permission Engine]
+    C --> D[Specialized AI Agents]
+    D --> E[Execution Environment]
+    E --> F[Independent Verification]
+    F --> G[Observability and Analytics]
     G --> B
+    F --> H[Human Oversight]
+    H --> B
+
+    style B fill:#243b53,stroke:#627d98,color:#ffffff
+    style C fill:#243b53,stroke:#627d98,color:#ffffff
+    style D fill:#334e68,stroke:#829ab1,color:#ffffff
+    style F fill:#243b53,stroke:#627d98,color:#ffffff
 ```
 
+My engineering approach prioritizes:
+
+- Reliability over demonstrations
+- Architecture over isolated scripts
+- Measurable outcomes over technical complexity
+- Controlled autonomy over unrestricted execution
+- Long-term maintainability over short-term convenience
+
 ---
 
-## Currently Exploring
+## Technical Arsenal
 
-- Autonomous multi-agent architectures
-- Enterprise AI adoption
-- Business and operational analytics
-- Financial technology and quantitative research
-- Distributed systems and infrastructure engineering
+**Languages & Backend**
+
+`Python` `SQL` `TypeScript` `FastAPI` `Asyncio` `SQLAlchemy`
+
+**Artificial Intelligence**
+
+`LLM Integration` `AI Agents` `Multi-Agent Orchestration` `RAG` `OpenAI API` `Gemini API` `Prompt Engineering`
+
+**Data & Distributed Systems**
+
+`PostgreSQL` `Redis` `RabbitMQ` `Event-Driven Architecture` `REST APIs` `Webhooks`
+
+**Infrastructure & DevOps**
+
+`Linux` `Docker` `Proxmox` `Nginx` `Cloudflare` `Tailscale` `GitLab CI/CD`
+
+**Reliability & Security**
+
+`Pytest` `Ruff` `Sentry` `Snyk` `OWASP ZAP` `Observability` `Fault Tolerance`
+
+**Business & Enterprise Automation**
+
+`Process Analysis` `Workflow Automation` `API Integration` `Pipedrive` `Document Automation` `Power Automate`
+
+---
+
+## Professional Direction
+
+My long-term focus is the intersection of:
+
+- Autonomous systems engineering
+- Enterprise artificial intelligence
+- Business process intelligence
+- Financial technology
 - Intelligent decision-support systems
+- Distributed infrastructure
+
+I am particularly interested in environments where engineering decisions have measurable financial and operational consequences.
 
 ---
 
-*Most commercial and enterprise development takes place in private repositories. Public repositories represent personal experiments, research, and selected technical projects.*
+## Beyond Public Repositories
 
-**Engineering systems. Automating complexity. Creating measurable value.**
+A significant portion of my engineering work is conducted within private commercial and personal repositories.
+
+My public GitHub activity represents only a subset of my overall development, experimentation, and research.
+
+---
+
+**Think in systems. Engineer for reliability. Build for autonomy.**
