@@ -1,58 +1,120 @@
-### Backend Engineer | Python (FastAPI) | Async & AI Integrations
-**Based in Riga, Latvia** 
+### AI & Automation Specialist | Python Engineer | Intelligent Systems
 
-I specialize in building high-performance autonomous systems that bridge the gap between advanced AI and real-world business processes. Currently focused on architecting production-ready integrations for CRM ecosystems.
+**Based in Riga, Latvia · European Union**
 
----
+I work at the intersection of software engineering, artificial intelligence, and business process automation.
 
-### What I'm working on right now:
-* **High-End CRM Automation:** Developing an intelligent ecosystem for Pipedrive that automates the entire sales lifecycle—from AI-driven lead parsing to dynamic financial document generation (Leasing/VAT).
-* **Proprietary AI Logic:** Implementation of two-stage product matching (Fuzzy Search + LLM Selection) to optimize cost and accuracy in large-scale catalogs.
-* **Architecture & Reliability:** Building modular, asynchronous FastAPI applications designed for Fault-Tolerant Architecture with comprehensive monitoring (Sentry/Custom Alerts).
+My focus is on building reliable systems that transform complex business requirements into scalable, maintainable, and measurable technical solutions — from enterprise automation to autonomous AI infrastructure.
 
 ---
 
-### Tech Stack & Tools:
-* **Backend:** Python (FastAPI, Asyncio, SQLAlchemy)
-* **AI/LLM:** OpenAI API (GPT-6 astra/5.6), Prompt Engineering, RAG, Google Gemini API (3.1 pro / 3.8 flash / 3.5 flash lite)
-* **Databases:** PostgreSQL, Redis
-* **DevOps:** Docker & Docker Compose, Linux, Ngrok
-* **Tools:** Pipedrive API, WeasyPrint (PDF Gen), Jinja2
+## Professional Experience
+
+**Graduate AI & Automation Specialist — RS Group**
+
+Working within an international Centre of Expertise, focusing on:
+
+- Business process analysis and automation
+- AI-powered enterprise solutions
+- Process optimization and digital transformation
+- Python-based automation and system integrations
+- Collaboration with technical and business stakeholders
+- Solution reliability, documentation, and continuous improvement
 
 ---
 
-### System Architecture Focus:
-*I believe in clean, documented, and resilient code. Here is a snapshot of my typical integration workflow:*
+## Selected Projects
+
+### Intelligent CRM Automation
+
+An independently developed commercial automation ecosystem built around Pipedrive.
+
+- Automated sales and financial document workflows
+- Two-stage product matching using fuzzy search and LLM-based selection
+- Dynamic VAT and leasing calculations
+- Asynchronous processing, caching, and message queues
+- Automated PDF generation and external API integrations
+- Error monitoring, retry mechanisms, and failure recovery
+
+**Impact:** Approximately 35% reduction in manual processing time.
+
+### Autonomous AI Workforce
+
+An experimental multi-agent infrastructure designed to coordinate specialized AI agents across independent workflows.
+
+- Agent orchestration and task delegation
+- Persistent memory and knowledge management
+- Human-in-the-loop approval mechanisms
+- Permission management and execution isolation
+- Resource and inference budget management
+- Automated testing, monitoring, and recovery
+- Financial research and simulated algorithmic trading experiments
+
+Currently under active development as a long-term personal research and engineering project.
+
+### Self-Hosted Infrastructure & Homelab
+
+A personal environment for experimenting with infrastructure, networking, and autonomous services.
+
+- Proxmox virtualization and Linux containers
+- Docker-based application deployment
+- Secure remote access through Tailscale
+- Cloudflare Tunnel and reverse proxy configurations
+- Self-hosted AI services and home automation
+- Infrastructure monitoring and service management
+
+---
+
+## Technology Stack
+
+| Domain | Technologies |
+|---|---|
+| Backend Engineering | Python, FastAPI, Asyncio, SQLAlchemy |
+| Artificial Intelligence | OpenAI API, Google Gemini API, LLM integrations, RAG, AI Agents |
+| Data & Messaging | PostgreSQL, Redis, RabbitMQ |
+| Business Automation | REST APIs, Webhooks, Pipedrive, Google Workspace, Power Automate, UiPath |
+| Infrastructure | Docker, Linux, Proxmox, Nginx, Cloudflare, Tailscale |
+| Quality & Reliability | Pytest, Sentry, Ruff, Git, CI/CD |
+| Document Automation | Jinja2, WeasyPrint, DOCX, PDF |
+
+---
+
+## Engineering Philosophy
+
+I believe automation should deliver measurable business value rather than simply replace manual actions.
+
+My approach combines:
+
+- Business requirements before technical implementation
+- Reliability and maintainability by design
+- Security, isolation, and controlled autonomy
+- Measurable efficiency and operational improvements
+- Continuous testing and iterative development
 
 ```mermaid
 graph LR
-    subgraph External_Systems [Business Ecosystem]
-        CRM[CRM Platform]
-        Mail[Communication Channels]
-    end
-
-    subgraph Core_Engine [AI Automation Hub]
-        direction TB
-        Ingest[Data Ingestion Layer]
-        AI[Intelligence Engine]
-        DocGen[Document Synthesis]
-        
-        Ingest --> AI
-        AI --> DocGen
-    end
-
-    CRM -->|Events| Ingest
-    DocGen -->|Deliverables| CRM
-    DocGen -->|Notify| Mail
-
-    style Core_Engine fill:#656582,stroke:#333,stroke-width:2px
-    style External_Systems fill:#656582,stroke:#333,stroke-width:2px
+    A[Business Problem] --> B[Process Analysis]
+    B --> C[Solution Architecture]
+    C --> D[AI & Automation]
+    D --> E[Testing & Validation]
+    E --> F[Deployment]
+    F --> G[Monitoring & Analytics]
+    G --> B
 ```
-*(Note: Most of my active commercial development is done in private repositories to protect business logic.)*
 
 ---
 
-### Beyond the Code:
-* **The "Guarantor of Quality":** I don't just write code; I design systems that solve financial and operational bottlenecks.
-* **Speed & Efficiency:** My development process is as fast as my GLE—focused on rapid delivery without compromising the architecture.
-* **Networking:** Open for high-stakes AI integration projects and architectural consulting.
+## Currently Exploring
+
+- Autonomous multi-agent architectures
+- Enterprise AI adoption
+- Business and operational analytics
+- Financial technology and quantitative research
+- Distributed systems and infrastructure engineering
+- Intelligent decision-support systems
+
+---
+
+*Most commercial and enterprise development takes place in private repositories. Public repositories represent personal experiments, research, and selected technical projects.*
+
+**Engineering systems. Automating complexity. Creating measurable value.**
